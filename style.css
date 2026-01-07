@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Tajawal', sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f6c1cc, #fbe7ec);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #b84c65;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.products {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 30px;
+}
+
+.product-card {
+  max-width: 300px;
+  margin: 20px auto;
+  background: #fafafa;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.whatsapp {
+  background: #25D366;
+  margin-top: 10px;
+}
+
+.about, .trust {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.trust ul {
+  list-style: none;
+  padding: 0;
+}
+
+.trust li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.floating-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  color: white;
+  font-size: 28px;
+  padding: 12px 15px;
+  border-radius: 50%;
+  text-decoration: none;
+}
